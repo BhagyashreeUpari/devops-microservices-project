@@ -1,0 +1,29 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+*.egg-info/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+*.swp
+
+# Jenkins
+jenkins_home/
+
+# Secrets — never commit these
+*.env
+.env
+secrets/
